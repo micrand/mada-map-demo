@@ -1,0 +1,31 @@
+{
+  "features": 68,
+  "city_details": 11,
+  "groups": [
+    "GRPA2",
+    "GRPA1",
+    "GRP9",
+    "GRP8",
+    "GRP7",
+    "GRP6",
+    "GRP5",
+    "GRP4",
+    "GRP3",
+    "GRP2",
+    "GRP1"
+  ],
+  "panel_records": 6,
+  "group_point_matches": {
+    "GRPA2": "Toliara",
+    "GRPA1": "Tôlanaro",
+    "GRP9": "Vohipeno",
+    "GRP8": "Manakara",
+    "GRP7": "Fianarantsoa",
+    "GRP6": "Mananjary",
+    "GRP5": "Antsirabe",
+    "GRP4": null,
+    "GRP3": "Majunga",
+    "GRP2": "Nosy Be",
+    "GRP1": "Antsiranana"
+  }
+}
