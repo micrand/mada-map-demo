@@ -26,8 +26,60 @@
     return aliases.includes(normalize(featureName(feature)));
   }
   function initMap() {
-    state.map = L.map('mada-map', {zoomControl:false, dragging:false, scrollWheelZoom:false, doubleClickZoom:false, boxZoom:false, keyboard:false, touchZoom:false, attributionControl:true}).setView([-19.2,46.7],5.4);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:8,attribution:'&copy; OpenStreetMap'}).addTo(state.map);
+    state.map = L.map('mada-map', {
+      zoomControl: false,
+      dragging: false,
+      scrollWheelZoom: false,
+      doubleClickZoom: false,
+      boxZoom: false,
+      keyboard: false,
+      touchZoom: false,
+      attributionControl: true,
+      zoomSnap: 1,
+      minZoom: 4,
+      maxZoom: 8
+    }).setView([-19.2, 46.7], 5);
+
+    // Primary basemap: OpenStreetMap.
+    const osmLayer = L.tileLayer(
+      'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+      {
+        maxZoom: 8,
+        attribution: '&copy; OpenStreetMap contributors',
+        updateWhenIdle: true,
+        keepBuffer: 3
+      }
+    );
+
+    let tileErrors = 0;
+    let fallbackEnabled = false;
+
+    osmLayer.on('tileerror', () => {
+      tileErrors += 1;
+      // If OSM tiles are unavailable in the user's network, switch once
+      // to Carto's light basemap instead of leaving a fragmented map.
+      if (tileErrors >= 3 && !fallbackEnabled) {
+        fallbackEnabled = true;
+        state.map.removeLayer(osmLayer);
+        L.tileLayer(
+          'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+          {
+            maxZoom: 8,
+            attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+            updateWhenIdle: true,
+            keepBuffer: 3
+          }
+        ).addTo(state.map);
+      }
+    });
+
+    osmLayer.addTo(state.map);
+
+    // Leaflet must recalculate its viewport after the CSS grid has settled.
+    requestAnimationFrame(() => state.map.invalidateSize(false));
+    window.addEventListener('load', () => state.map.invalidateSize(false), { once: true });
+    window.addEventListener('resize', () => state.map.invalidateSize(false));
+    setTimeout(() => state.map.invalidateSize(false), 250);
   }
   function coords(feature) {
     const g=feature.geometry;

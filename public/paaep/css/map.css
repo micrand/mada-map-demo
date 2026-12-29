@@ -5,3 +5,8 @@
 
 /* ENS1 group and category controls */
 .ens1-controls{padding:4px 14px 10px;border-bottom:1px solid #e8eef1}.control-label{display:block;font-size:11px;font-weight:750;color:#526b7a;margin:7px 0 6px}.group-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.group-btn{border:1px solid #cbd7df;border-radius:5px;background:#fff;color:#345064;padding:6px 7px;font:600 11px/1.25 inherit;text-align:left;cursor:pointer}.group-btn:hover,.group-btn.active{background:#075985;border-color:#075985;color:#fff}.group-status{font-size:10px;color:#71828d;margin:7px 0}.ens1-controls select{width:100%;padding:8px;border:1px solid #cbd7df;border-radius:6px;background:#fff;color:#203746;font:inherit;font-size:12px}.empty-state.compact{padding:24px 12px;font-size:12px}.data-note{font-size:11px;color:#7b6a42;background:#fff8e8;border-left:3px solid #e0b45c;padding:9px 10px;margin-top:14px}
+
+/* Leaflet rendering hardening: keep map tiles at their native 256px size. */
+#mada-map.leaflet-container { width: 100%; height: 100%; min-height: 580px; overflow: hidden; }
+#mada-map .leaflet-tile { max-width: none !important; max-height: none !important; }
+#mada-map .leaflet-tile-container img { width: 256px; height: 256px; }
