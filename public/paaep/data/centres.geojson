@@ -1,0 +1,1923 @@
+{
+  "type": "FeatureCollection",
+  "name": "PAAEP_68_centres",
+  "crs_note": "Coordonnées longitude/latitude WGS 84 (EPSG:4326), selon les fichiers PRJ et les coordonnées des shapefiles.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0388429,
+          -19.8854132
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Antsirabe",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Antsirabe",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0777685,
+          -21.4610896
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Fianarantsoa",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Fianarantsoa",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.0115341,
+          -22.145374
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Manakara",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Manakara",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.3516988,
+          -21.2239644
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Mananjary",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Mananjary",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6783558,
+          -23.3594636
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Toliara",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Toliara",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9825412,
+          -25.0286642
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Tôlanaro",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Tôlanaro",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2902257,
+          -12.287021
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Antsiranana",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Antsiranana",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.25897,
+          -13.3955249
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Nosy Be",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Nosy Be",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Villes_secondaires_PAAEP-09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3173013,
+          -15.7179739
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Majunga",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Majunga",
+        "category": "Ville secondaire PAAEP",
+        "source_layer": "Villes_secondaires_PAAEP",
+        "source_record": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.36404,
+          -19.127159
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Mahasolo",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.36404,
+        "Latitude": -19.127159,
+        "name": "Mahasolo",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.5933382,
+          -18.4131775
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Fenoarivo Centre",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.5933382,
+        "Latitude": -18.4131775,
+        "name": "Fenoarivo Centre",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0467851,
+          -18.7711813
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Tsiroanomandidy",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.0467851,
+        "Latitude": -18.7711813,
+        "name": "Tsiroanomandidy",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9125401,
+          -18.9474255
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Miarinarivo",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.9125401,
+        "Latitude": -18.9474255,
+        "name": "Miarinarivo",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.7192363,
+          -18.9730584
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Analavory",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.7192363,
+        "Latitude": -18.9730584,
+        "name": "Analavory",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.2844892,
+          -20.2985148
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Morondava",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.2844892,
+        "Latitude": -20.2985148,
+        "name": "Morondava",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5431306,
+          -19.6971554
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Belon'i Tsiribihina",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.5431306,
+        "Latitude": -19.6971554,
+        "name": "Belon'i Tsiribihina",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6694175,
+          -20.378954
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Mahabo",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.6694175,
+        "Latitude": -20.378954,
+        "name": "Mahabo",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.099257,
+          -23.2718771
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Betroka",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.099257,
+        "Latitude": -23.2718771,
+        "name": "Betroka",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3887416,
+          -25.0390926
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Amboasary-Atsimo",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.3887416,
+        "Latitude": -25.0390926,
+        "name": "Amboasary-Atsimo",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.8121976,
+          -25.0306449
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Manambaro",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.8121976,
+        "Latitude": -25.0306449,
+        "name": "Manambaro",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.7479102,
+          -24.6954593
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ampanihy",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.7479102,
+        "Latitude": -24.6954593,
+        "name": "Ampanihy",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.3600894,
+          -21.7448127
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Morombe",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 43.3600894,
+        "Latitude": -21.7448127,
+        "name": "Morombe",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3283213,
+          -21.4327948
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Manja",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.3283213,
+        "Latitude": -21.4327948,
+        "name": "Manja",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3827547,
+          -23.7219872
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Betioky",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.3827547,
+        "Latitude": -23.7219872,
+        "name": "Betioky",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.3117817,
+          -24.2221533
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Bekily",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 45.3117817,
+        "Latitude": -24.2221533,
+        "name": "Bekily",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.498348,
+          -23.50284
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Bezaha",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.498348,
+        "Latitude": -23.50284,
+        "name": "Bezaha",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.4863093,
+          -25.3168473
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Tsihombe",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 45.4863093,
+        "Latitude": -25.3168473,
+        "name": "Tsihombe",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.000628,
+          -13.3631957
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Vohémar",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 50.000628,
+        "Latitude": -13.3631957,
+        "name": "Vohémar",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4537424,
+          -13.6635336
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ambanja",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 48.4537424,
+        "Latitude": -13.6635336,
+        "name": "Ambanja",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.2758547,
+          -14.9010727
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Antalaha",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 50.2758547,
+        "Latitude": -14.9010727,
+        "name": "Antalaha",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.1678121,
+          -14.2713338
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Sambava",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 50.1678121,
+        "Latitude": -14.2713338,
+        "name": "Sambava",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.6518174,
+          -14.6620873
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Andapa",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 49.6518174,
+        "Latitude": -14.6620873,
+        "name": "Andapa",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.0499647,
+          -13.19477
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ambilobe",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 49.0499647,
+        "Latitude": -13.19477,
+        "name": "Ambilobe",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 24
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.5444078,
+          -16.4432902
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Madirovalo",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.5444078,
+        "Latitude": -16.4432902,
+        "name": "Madirovalo",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 25
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6235612,
+          -18.6757372
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Antsalova",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.6235612,
+        "Latitude": -18.6757372,
+        "name": "Antsalova",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 26
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9960743,
+          -14.8851268
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Antsohihy",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 47.9960743,
+        "Latitude": -14.8851268,
+        "name": "Antsohihy",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 27
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.5441019,
+          -15.2537926
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Befandriana nord",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 48.5441019,
+        "Latitude": -15.2537926,
+        "name": "Befandriana nord",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 28
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.6672509,
+          -15.563441
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Port Berger",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 47.6672509,
+        "Latitude": -15.563441,
+        "name": "Port Berger",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 29
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.7164256,
+          -16.4708895
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ambatoboeny",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.7164256,
+        "Latitude": -16.4708895,
+        "name": "Ambatoboeny",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4833725,
+          -16.7482328
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Besalampy",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.4833725,
+        "Latitude": -16.7482328,
+        "name": "Besalampy",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 31
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.8289447,
+          -16.9502907
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Maevatanana",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.8289447,
+        "Latitude": -16.9502907,
+        "name": "Maevatanana",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 32
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0365366,
+          -18.0576821
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Maintirano",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.0365366,
+        "Latitude": -18.0576821,
+        "name": "Maintirano",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 33
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.6479775,
+          -16.0916523
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Mampikony",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 47.6479775,
+        "Latitude": -16.0916523,
+        "name": "Mampikony",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 34
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8294649,
+          -15.843576
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Mandritsara",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 48.8294649,
+        "Latitude": -15.843576,
+        "name": "Mandritsara",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 35
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.6463975,
+          -16.1073563
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Marovoay",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 46.6463975,
+        "Latitude": -16.1073563,
+        "name": "Marovoay",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 36
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8670143,
+          -16.010473
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Mitsinjo",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 45.8670143,
+        "Latitude": -16.010473,
+        "name": "Mitsinjo",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 37
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.925551,
+          -17.8189897
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Morafenobe",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 44.925551,
+        "Latitude": -17.8189897,
+        "name": "Morafenobe",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 38
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.6379945,
+          -15.498948
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Anahidrano",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "Longitude": 47.6379945,
+        "Latitude": -15.498948,
+        "name": "Anahidrano",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 39
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "41_Autres_Centres_JIRAMA-40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.74058998,
+          -19.16943006
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Soavinandriana",
+        "FolderPath": "",
+        "SymbolID": 0,
+        "AltMode": 0,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": 0,
+        "LabelID": 0,
+        "Longitude": 46.74059,
+        "Latitude": -19.16943,
+        "name": "Soavinandriana",
+        "category": "Autre centre JIRAMA",
+        "source_layer": "41_Autres_Centres_JIRAMA",
+        "source_record": 40
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4392352,
+          -19.3836846
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ambatolampy",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Ambatolampy",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4787258,
+          -17.86129
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ambatondrazaka",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Ambatondrazaka",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.227536,
+          -18.9467556
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Moramanga Ville",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Moramanga Ville",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.8119079,
+          -18.9201638
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Manjakandriana",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Manjakandriana",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3253066,
+          -19.6611786
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Antanifotsy",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Antanifotsy",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.2459749,
+          -20.5362627
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ambositra",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Ambositra",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9368047,
+          -21.8315657
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ambalavao",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Ambalavao",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.455059,
+          -21.2595875
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ranomafana",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Ranomafana",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.8402601,
+          -22.3539973
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Vohipeno",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Vohipeno",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.6000915,
+          -23.351544
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Vangaindrano",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Vangaindrano",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.8308052,
+          -22.8217152
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Farafangana",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Farafangana",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.888293,
+          -22.4807575
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Ivohibe",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Ivohibe",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.744934,
+          -22.6949968
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Tangainony",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Tangainony",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.3957836,
+          -18.1442811
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Tamatave",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Tamatave",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.5853012,
+          -16.9214298
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Soanierana Ivongo",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Soanierana Ivongo",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.4084837,
+          -17.3814144
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Fenoarivo Atsinanana",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Fenoarivo Atsinanana",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8070527,
+          -19.894468
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Mahanoro",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Mahanoro",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.9002416,
+          -16.8763613
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Sainte-Marie",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Sainte-Marie",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Centres_JIRAMA_Cote_Est-19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.9786469,
+          -19.3346693
+        ]
+      },
+      "properties": {
+        "OID_": 0,
+        "Name": "Vatomandry",
+        "FolderPath": "68 centres JIRAMA",
+        "SymbolID": 0,
+        "AltMode": -1,
+        "Base": 0.0,
+        "Snippet": "",
+        "PopupInfo": "",
+        "HasLabel": -1,
+        "LabelID": 0,
+        "name": "Vatomandry",
+        "category": "Centre JIRAMA Côte Est",
+        "source_layer": "Centres_JIRAMA_Cote_Est",
+        "source_record": 19
+      }
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+[
+  {
+    "shape_name": "Image 72",
+    "relationship_id": "rId1",
+    "source_media": "xl/media/image1.jpeg",
+    "file": "media/Image_72.jpeg",
+    "group_prefix": null,
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "Logo_PAAEP",
+    "relationship_id": "rId2",
+    "source_media": "xl/media/image2.jpeg",
+    "file": "media/Logo_PAAEP.jpeg",
+    "group_prefix": null,
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "Logo_MEAH",
+    "relationship_id": "rId3",
+    "source_media": "xl/media/image3.png",
+    "file": "media/Logo_MEAH.png",
+    "group_prefix": null,
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "Logo_RepMada",
+    "relationship_id": "rId4",
+    "source_media": "xl/media/image4.png",
+    "file": "media/Logo_RepMada.png",
+    "group_prefix": null,
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "Carteppl",
+    "relationship_id": "rId5",
+    "source_media": "xl/media/image5.jpeg",
+    "file": "media/Carteppl.jpeg",
+    "group_prefix": null,
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "ENS1_GRPA2_Img03",
+    "relationship_id": "rId6",
+    "source_media": "xl/media/image6.png",
+    "file": "media/ENS1_GRPA2_Img03.png",
+    "group_prefix": "ENS1_GRPA2",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRPA1_Img03",
+    "relationship_id": "rId7",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRPA1_Img03.png",
+    "group_prefix": "ENS1_GRPA1",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP9_Img03",
+    "relationship_id": "rId8",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRP9_Img03.png",
+    "group_prefix": "ENS1_GRP9",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP8_Img04",
+    "relationship_id": "rId9",
+    "source_media": "xl/media/image8.png",
+    "file": "media/ENS1_GRP8_Img04.png",
+    "group_prefix": "ENS1_GRP8",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP8_Img03",
+    "relationship_id": "rId10",
+    "source_media": "xl/media/image6.png",
+    "file": "media/ENS1_GRP8_Img03.png",
+    "group_prefix": "ENS1_GRP8",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP8_Img02",
+    "relationship_id": "rId11",
+    "source_media": "xl/media/image9.png",
+    "file": "media/ENS1_GRP8_Img02.png",
+    "group_prefix": "ENS1_GRP8",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP8_Img01",
+    "relationship_id": "rId12",
+    "source_media": "xl/media/image10.png",
+    "file": "media/ENS1_GRP8_Img01.png",
+    "group_prefix": "ENS1_GRP8",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP7_Img03",
+    "relationship_id": "rId13",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRP7_Img03.png",
+    "group_prefix": "ENS1_GRP7",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP7_Img02",
+    "relationship_id": "rId14",
+    "source_media": "xl/media/image11.png",
+    "file": "media/ENS1_GRP7_Img02.png",
+    "group_prefix": "ENS1_GRP7",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP7_Img01",
+    "relationship_id": "rId15",
+    "source_media": "xl/media/image12.png",
+    "file": "media/ENS1_GRP7_Img01.png",
+    "group_prefix": "ENS1_GRP7",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP6_Img05",
+    "relationship_id": "rId16",
+    "source_media": "xl/media/image13.png",
+    "file": "media/ENS1_GRP6_Img05.png",
+    "group_prefix": "ENS1_GRP6",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP6_Img04",
+    "relationship_id": "rId17",
+    "source_media": "xl/media/image14.png",
+    "file": "media/ENS1_GRP6_Img04.png",
+    "group_prefix": "ENS1_GRP6",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP6_Img03",
+    "relationship_id": "rId18",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRP6_Img03.png",
+    "group_prefix": "ENS1_GRP6",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP6_Img02",
+    "relationship_id": "rId19",
+    "source_media": "xl/media/image15.png",
+    "file": "media/ENS1_GRP6_Img02.png",
+    "group_prefix": "ENS1_GRP6",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP6_Img01",
+    "relationship_id": "rId20",
+    "source_media": "xl/media/image16.png",
+    "file": "media/ENS1_GRP6_Img01.png",
+    "group_prefix": "ENS1_GRP6",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP5_Img03",
+    "relationship_id": "rId21",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRP5_Img03.png",
+    "group_prefix": "ENS1_GRP5",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP5_Img01",
+    "relationship_id": "rId22",
+    "source_media": "xl/media/image17.png",
+    "file": "media/ENS1_GRP5_Img01.png",
+    "group_prefix": "ENS1_GRP5",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP4_Img04",
+    "relationship_id": "rId23",
+    "source_media": "xl/media/image18.jpeg",
+    "file": "media/ENS1_GRP4_Img04.jpeg",
+    "group_prefix": "ENS1_GRP4",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP4_Img03",
+    "relationship_id": "rId24",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRP4_Img03.png",
+    "group_prefix": "ENS1_GRP4",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP4_Img02",
+    "relationship_id": "rId25",
+    "source_media": "xl/media/image19.jpeg",
+    "file": "media/ENS1_GRP4_Img02.jpeg",
+    "group_prefix": "ENS1_GRP4",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP4_Img01",
+    "relationship_id": "rId26",
+    "source_media": "xl/media/image20.jpeg",
+    "file": "media/ENS1_GRP4_Img01.jpeg",
+    "group_prefix": "ENS1_GRP4",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP3_Img03",
+    "relationship_id": "rId27",
+    "source_media": "xl/media/image21.jpeg",
+    "file": "media/ENS1_GRP3_Img03.jpeg",
+    "group_prefix": "ENS1_GRP3",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP3_Img02",
+    "relationship_id": "rId28",
+    "source_media": "xl/media/image22.jpeg",
+    "file": "media/ENS1_GRP3_Img02.jpeg",
+    "group_prefix": "ENS1_GRP3",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP3_Img01",
+    "relationship_id": "rId29",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRP3_Img01.png",
+    "group_prefix": "ENS1_GRP3",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP2_Img01",
+    "relationship_id": "rId30",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRP2_Img01.png",
+    "group_prefix": "ENS1_GRP2",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP1_Img03",
+    "relationship_id": "rId31",
+    "source_media": "xl/media/image7.png",
+    "file": "media/ENS1_GRP1_Img03.png",
+    "group_prefix": "ENS1_GRP1",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP1_Img02",
+    "relationship_id": "rId32",
+    "source_media": "xl/media/image23.jpeg",
+    "file": "media/ENS1_GRP1_Img02.jpeg",
+    "group_prefix": "ENS1_GRP1",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS1_GRP1_Img01",
+    "relationship_id": "rId33",
+    "source_media": "xl/media/image24.jpeg",
+    "file": "media/ENS1_GRP1_Img01.jpeg",
+    "group_prefix": "ENS1_GRP1",
+    "association_status": "candidate_by_shape_name"
+  },
+  {
+    "shape_name": "ENS2_Carte11",
+    "relationship_id": "rId34",
+    "source_media": "xl/media/image25.jpeg",
+    "file": "media/ENS2_Carte11.jpeg",
+    "group_prefix": null,
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "ENS2_Img01",
+    "relationship_id": "rId35",
+    "source_media": "xl/media/image6.png",
+    "file": "media/ENS2_Img01.png",
+    "group_prefix": "ENS2",
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "Toggle_Img03",
+    "relationship_id": "rId36",
+    "source_media": "xl/media/image26.png",
+    "file": "media/Toggle_Img03.png",
+    "group_prefix": "Toggle",
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "Image 68",
+    "relationship_id": "rId37",
+    "source_media": "xl/media/image27.jpeg",
+    "file": "media/Image_68.jpeg",
+    "group_prefix": null,
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "ENS3_CarteFA",
+    "relationship_id": "rId38",
+    "source_media": "xl/media/image28.jpeg",
+    "file": "media/ENS3_CarteFA.jpeg",
+    "group_prefix": null,
+    "association_status": "unclassified"
+  },
+  {
+    "shape_name": "Toggle_Img04",
+    "relationship_id": "rId39",
+    "source_media": "xl/media/image29.jpeg",
+    "file": "media/Toggle_Img04.jpeg",
+    "group_prefix": "Toggle",
+    "association_status": "unclassified"
+  }
+]

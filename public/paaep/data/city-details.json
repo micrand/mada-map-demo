@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "toliara",
+    "name": "Toliara",
+    "title": "Ville de Toliara",
+    "group_code": "GRPA2",
+    "source_shape": "ENS1_GRPA2_Txt01",
+    "description": "À Toliara, le PAAEP intervient à travers des actions urgentes destinées à améliorer le service d’AEP, notamment par la réduction des heures de coupure et l’amélioration de la desserte des zones déjà couvertes par le réseau.\n\nCes interventions sont essentiellement mises en œuvre dans le cadre du DAO 24, relatif à la fourniture d’équipements hydrauliques et électromécaniques.\n\nLe PAAEP finance également une étude de schéma directeur hydraulique pour la ville.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [],
+    "photo_association_status": "no_candidate_photo_after_excluding_Img03_graphic_objects"
+  },
+  {
+    "slug": "tolagnaro",
+    "name": "Tolagnaro",
+    "title": "Ville de Tolagnaro",
+    "group_code": "GRPA1",
+    "source_shape": "ENS1_GRPA1_Txt01",
+    "description": "À Tolagnaro, l’intervention repose également sur des actions urgentes visant à améliorer le service d’AEP, notamment par la réduction des heures de coupure et l’amélioration de la desserte dans les secteurs déjà couverts.\n\nCes actions sont principalement mises en œuvre dans le cadre du DAO 24, relatif à la fourniture d’équipements hydrauliques et électromécaniques.\n\nLe PAAEP finance en outre une étude de schéma directeur hydraulique pour la ville.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [],
+    "photo_association_status": "no_candidate_photo_after_excluding_Img03_graphic_objects"
+  },
+  {
+    "slug": "vohipeno",
+    "name": "Vohipeno",
+    "title": "Ville de Vohipeno",
+    "group_code": "GRP9",
+    "source_shape": "ENS1_GRP9_Txt01",
+    "description": "À Vohipeno, l’intervention du PAAEP est principalement axée sur la fourniture et la pose d’équipements électromécaniques au niveau des stations de pompage, afin d’optimiser le fonctionnement du système d’AEP. Ces interventions sont réalisées dans le cadre du DAO 1, qui mutualise ces fournitures et travaux pour plusieurs villes d’intervention.\n\nPar ailleurs, 10 écoles et 5 centres de santé du district de Vohipeno bénéficieront de travaux de construction et/ou de réhabilitation d’infrastructures WASH.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [],
+    "photo_association_status": "no_candidate_photo_after_excluding_Img03_graphic_objects"
+  },
+  {
+    "slug": "manakara",
+    "name": "Manakara",
+    "title": "Ville de Manakara",
+    "group_code": "GRP8",
+    "source_shape": "ENS1_GRP8_Txt01",
+    "description": "À Manakara, le service d’AEP est marqué par un déficit important de production, des coupures fréquentes, des secteurs raccordés mais non desservis et la distribution d’eau saumâtre en période d’étiage.\n\nLe PAAEP mobilise environ 15 M USD à travers quatre DAO :\n\nDAO 1 : fourniture et pose d’équipements électromécaniques pour remplacer et sécuriser les stations de pompage existantes ;\n\nDAO 13 : remplacement de 11,5 km de conduites vétustes afin d’améliorer la qualité du service et réduire les pertes en eau ;\n\nDAO 15 : réhabilitation du système d’AEP en complément du DAO 1 pour optimiser les infrastructures existantes ;\n\nDAO 22 : renforcement, sécurisation et extension du réseau, notamment par la construction de nouvelles stations de captage, traitement et pompage ainsi que de nouveaux réservoirs, afin d’assurer une desserte en eau douce toute l’année.\n\nLa ville bénéficie également du programme de branchement promotionnel avec plus de 5 000 ménages raccordés et 90 bornes-fontaines.\n\nEn outre, 15 écoles et 10 centres de santé bénéficieront de travaux d’amélioration des infrastructures WASH.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [
+      "media/ENS1_GRP8_Img04.png",
+      "media/ENS1_GRP8_Img02.png",
+      "media/ENS1_GRP8_Img01.png"
+    ],
+    "photo_association_status": "candidate_by_excel_group_and_shape_name_not_yet_visually_validated"
+  },
+  {
+    "slug": "fianarantsoa",
+    "name": "Fianarantsoa",
+    "title": "Ville de Fianarantsoa",
+    "group_code": "GRP7",
+    "source_shape": "ENS1_GRP7_Txt01",
+    "description": "À Fianarantsoa, les difficultés du service d’AEP se traduisent notamment par des coupures fréquentes et l’interruption de la desserte dans certains secteurs périphériques.\n\nLe PAAEP mobilise environ 24 M USD à travers trois DAO :\n\nDAO 1 : fourniture et pose d’équipements électromécaniques pour les stations de pompage, mutualisées avec celles des autres villes, afin d’optimiser le fonctionnement du système, réduire les coupures et améliorer la desserte ;\n\nDAO 15 : travaux d’urgence permettant une augmentation à court terme de la production estimée à 4 800 m³/jour, grâce à la mise en service de la station d’Andohabevava ;\n\nDAO 21 : travaux de renforcement, de sécurisation et d’extension du système d’AEP afin de résorber les déficits et d’assurer la desserte à l’horizon 2035.\n\nLe programme de branchement promotionnel prévoit également plus de 5 000 raccordements et 90 bornes-fontaines.\n\nPar ailleurs, 25 écoles et 15 centres de santé de la région Matsiatra Ambony bénéficieront de travaux de construction et/ou de réhabilitation d’infrastructures WASH.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [
+      "media/ENS1_GRP7_Img02.png",
+      "media/ENS1_GRP7_Img01.png"
+    ],
+    "photo_association_status": "candidate_by_excel_group_and_shape_name_not_yet_visually_validated"
+  },
+  {
+    "slug": "mananjary",
+    "name": "Mananjary",
+    "title": "Ville de Mananjary",
+    "group_code": "GRP6",
+    "source_shape": "ENS1_GRP6_Txt01",
+    "description": "Outre le déficit de production et les faibles performances techniques du réseau, qui se traduisent par des coupures d’eau fréquentes et des interruptions quasi permanentes de la desserte dans certains secteurs de distribution, le système d’AEP de la ville de Mananjary est également caractérisé par une augmentation de la salinité de l’eau captée en période d’étiage. Cette situation entraîne la distribution d’eau saumâtre aux abonnés durant certaines périodes de l’année.\n\nL’intervention du PAAEP à Mananjary est structurée autour de 3 principaux DAO, pour un montant global estimé à environ 10 millions USD :\n\nDAO n°1 : fourniture de pompes et de groupes électrogènes en remplacement des équipements vétustes et à très faible performance actuellement en service au niveau des stations de pompage ;\n\nDAO n°14 : remplacement de 17 kilomètres de conduites vétustes, permettant d’améliorer la qualité du service d’AEP dans les zones concernées et de renforcer la performance technique et financière de la JIRAMA dans la ville ;\n\nDAO n°16 : construction d’une nouvelle station de captage et de traitement d’eau potable à Tsaravary, d’une capacité de production de 2 600 m³/jour, destinée à assurer une desserte en eau douce tout au long de l’année.\n\n10 écoles et 5 centres de santé du district de Mananjary bénéficieront également de travaux de construction et/ou réhabilitation d'infrastructures WASH",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [
+      "media/ENS1_GRP6_Img05.png",
+      "media/ENS1_GRP6_Img04.png",
+      "media/ENS1_GRP6_Img02.png",
+      "media/ENS1_GRP6_Img01.png"
+    ],
+    "photo_association_status": "candidate_by_excel_group_and_shape_name_not_yet_visually_validated"
+  },
+  {
+    "slug": "antsirabe",
+    "name": "Antsirabe",
+    "title": "Ville d'Antsirabe",
+    "group_code": "GRP5",
+    "source_shape": "ENS1_GRP5_Txt01",
+    "description": "Antsirabe est confrontée à un déficit de production et à un faible rendement du réseau, se traduisant par des coupures fréquentes et l’interruption de la desserte dans certains secteurs périphériques.\n\nTrois DAO, pour environ 30 M USD, constituent le plan de redressement à court terme et à l’horizon 2035 :\n\nDAO 1 : acquisition d’équipements, notamment groupes électropompes et groupes électrogènes, pour optimiser le fonctionnement du système d’AEP ;\n\nDAO 16 : travaux permettant une production additionnelle à court terme estimée à 16 000 m³/jour, grâce au renforcement du captage d’Andrakiba et de la station de traitement d’Ambatofinandrahana ;\n\nDAO 20 : grands travaux structurants destinés à améliorer durablement le service d’eau des abonnés de la JIRAMA à l’horizon 2035.\n\nLe programme de branchement promotionnel prévoit le raccordement de plus de 5 000 ménages et la construction de 90 bornes-fontaines.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [
+      "media/ENS1_GRP5_Img01.png"
+    ],
+    "photo_association_status": "candidate_by_excel_group_and_shape_name_not_yet_visually_validated"
+  },
+  {
+    "slug": "grand-antananarivo",
+    "name": "Grand Antananarivo",
+    "title": "Grand Antananarivo",
+    "group_code": "GRP4",
+    "source_shape": "ENS1_GRP4_Txt01",
+    "description": "Le Grand Antananarivo, composé de 38 communes, bénéficie d’une part prépondérante de l’enveloppe budgétaire initiale et du financement additionnel du PAAEP, pour environ 170 M USD. L’intervention, particulièrement diversifiée sur le volet Eau, met l’accent sur les actions urgentes de redressement du service d’AEP et s’articule autour de trois axes : renforcement de la production, renforcement du réseau de distribution et branchements promotionnels.\n\nRenforcement de la production et réduction des eaux non facturées\n\nLe déficit entre la ressource disponible et les besoins est estimé à 100 000 m³/jour. Pour contribuer à résorber ce déficit, le PAAEP prévoit notamment :\n\nDAO 1 : renforcement de Mandroseza II Bis, pour 20 000 m³/jour supplémentaires, dont 12 000 m³/jour déjà injectés dans le réseau ;\n\nDAO 11 : construction d’UCT à Mandroseza, Andohanimandresa, Ankadindratombo et Tanjombato, pour un total de 33 000 m³/jour, dont 31 000 m³/jour déjà injectés ;\n\nDAO 12 : renforcement des UCT d’Ivato (captage Laniera) et d’Ambohidrapeto (captage Ampiriky), pour une production additionnelle attendue de 2 400 m³/jour ;\n\nDAO 5 : renforcement des stations de production de Vontovorona, Faralaza et Ankadivorobe, permettant une production supplémentaire de 10 000 m³/jour ;\n\nDAO 8 : construction d’une nouvelle station de production à Ambohitrimanjaka, d’une capacité additionnelle de 30 000 m³/jour ;\n\nDAO 4 : remplacement de 64 km de conduites vétustes afin de réduire les eaux non facturées, dont le taux avoisine 50 % ;\n\nDAO 31 : mise en place d’un système de sectorisation (DMA) du réseau de la JIRAMA Antananarivo, contribuant également à la réduction des eaux non facturées.\n\nRenforcement du réseau de distribution\n\nLes investissements portent également sur la distribution à travers :\n\nDAO 2 : construction d’une nouvelle station de pompage à Mandroseza I et de trois surpresseurs à Betongolo, Ambodimita et Mandriambero, avec un achèvement prévu fin 2026 ;\n\nDAO 3 : construction de deux réservoirs de 1 000 m³ à Ambohidrapeto et 4 000 m³ à Iavoloha ;\n\nDAO 6 : installation de pompes, renforcement des conduites de transfert vers Ankatso, Campus, Ambohidempona et Amoronakona (bretelle), ainsi que mise en place de deux décanteurs lamellaires pour améliorer les performances de traitement de Mandroseza II et II Bis ;\n\nDAO 38 : fourniture et pose de compteurs prépayés destinés au remplacement des compteurs institutionnels.\n\nBranchements promotionnels, WASH et études stratégiques\n\nLe programme de branchement promotionnel prévoit la fourniture et les travaux nécessaires au branchement de 50 000 nouveaux clients de la JIRAMA, avec un démarrage prévu au dernier trimestre 2026. En complément, l’acquisition de compteurs financée par le PAAEP a déjà permis le branchement effectif de 7 000 ménages, dont le processus était bloqué par l’insuffisance du stock d’équipements de la JIRAMA.\n\nLe PAAEP finance également la construction et/ou réhabilitation d’infrastructures EAH dans 200 écoles et 35 centres de santé de l’agglomération d’Antananarivo.\n\nEnfin, plusieurs études stratégiques sont conduites dans le Grand Antananarivo : schéma directeur hydraulique, revue de sécurité des barrages de Tsiazompaniry et Mantasoa, étude de Gestion Intégrée des Ressources en Eau (GIRE) du bassin versant de l’Ikopa, ainsi qu’une étude sur l’implantation d’un barrage de retenue en aval de Tsiazompaniry.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [
+      "media/ENS1_GRP4_Img04.jpeg",
+      "media/ENS1_GRP4_Img02.jpeg",
+      "media/ENS1_GRP4_Img01.jpeg"
+    ],
+    "photo_association_status": "candidate_by_excel_group_and_shape_name_not_yet_visually_validated"
+  },
+  {
+    "slug": "mahajanga",
+    "name": "Mahajanga",
+    "title": "Ville de Mahajanga",
+    "group_code": "GRP3",
+    "source_shape": "ENS1_GRP3_Txt01",
+    "description": "Le service d’AEP de Mahajanga reste fortement affecté par la vétusté des infrastructures, le déficit de production, la croissance démographique et touristique ainsi que l’état dégradé des conduites et équipements, entraînant des coupures récurrentes et l’interruption de la desserte dans certains secteurs.\n\nLe PAAEP mobilise environ 30 M USD à travers quatre DAO complémentaires :\n\nDAO 24 : fourniture et pose d’équipements destinés notamment au remplacement d’équipements de pompage peu performants, afin d’améliorer à moyen terme la production et d’atténuer les pénuries ;\n\nDAO 17 : réhabilitation des ouvrages et remise en service de forages hors service, en complément du DAO 24, avec 2 400 m³/jour de production additionnelle attendue et remplacement de 6 km de conduites vétustes sur des axes critiques ;\n\nDAO 23 : réalisation de 9 forages, chacun avec un débit d’exploitation de 200 m³/h, soit une production totale de 43 200 m³/jour ;\n\nDAO 18 : construction de la station de pompage d’eau traitée SP0, équipement et raccordement des neuf forages, ainsi que fourniture et pose de 88 km de conduites, y compris les extensions et le remplacement de conduites vétustes.Ces travaux doivent permettre, à l’horizon 2035, de résorber les principales défaillances du système d’AEP.\n\nLe programme de branchement promotionnel prévoit également 90 bornes-fontaines et le raccordement subventionné de 6 000 ménages vulnérables, permettant à environ 60 000 personnes supplémentaires d’accéder à un service d’AEP.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [
+      "media/ENS1_GRP3_Img02.jpeg",
+      "media/ENS1_GRP3_Img01.png"
+    ],
+    "photo_association_status": "candidate_by_excel_group_and_shape_name_not_yet_visually_validated"
+  },
+  {
+    "slug": "nosy-be",
+    "name": "Nosy Be",
+    "title": "Ville de Nosy Be",
+    "group_code": "GRP2",
+    "source_shape": "ENS1_GRP2_Txt01",
+    "description": "À Nosy Be, le PAAEP intervient principalement à travers des actions urgentes destinées à améliorer le service d’AEP, notamment en réduisant les heures de coupure et en améliorant la desserte des zones déjà couvertes par le réseau.\n\nCes interventions sont mises en œuvre notamment dans le cadre du DAO 24, relatif à la fourniture et à la pose d’équipements électromécaniques destinés à remplacer ceux dont la vétusté limite fortement les performances du réseau.\n\nLe PAAEP finance également les études APS/APD/DAO ainsi que les études environnementales et sociales (E&S)relatives au renforcement, à la sécurisation et à l’extension du système d’AEP. Toutefois, les travaux issus de ces études ne sont pas couverts par l’enveloppe budgétaire actuelle du PAAEP.\n\n.",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [
+      "media/ENS1_GRP2_Img01.png"
+    ],
+    "photo_association_status": "candidate_by_excel_group_and_shape_name_not_yet_visually_validated"
+  },
+  {
+    "slug": "antsiranana",
+    "name": "Antsiranana",
+    "title": "Ville d'Antsiranana",
+    "group_code": "GRP1",
+    "source_shape": "ENS1_GRP1_Txt01",
+    "description": "À Antsiranana, l’intervention du PAAEP vise principalement à améliorer durablement le service d’AEP, dans un contexte marqué par la vétusté des ouvrages et équipements de la JIRAMA, leur faible fonctionnalité et une production insuffisante face à une demande en eau croissante. Deux principaux DAO y contribuent :\n\nDAO 17 (5,7 M USD) : réhabilitation des ouvrages de génie civil et remplacement des équipements électromécaniques ;\n\nDAO 24 : environ 1 M USD destiné à la fourniture d’équipements hydrauliques et électromécaniques en remplacement des infrastructures vétustes.\n\nEn parallèle, le DAO 23 porte sur des forages au champ captant de Namakia, afin de confirmer la disponibilité de la ressource nécessaire au renforcement et à l’extension définis dans l’APD et, si la ressource est suffisante, de disposer d’un champ captant prêt à être équipé.\n\nEn cas de productivité insuffisante de Namakia, l’APD sera reprise sur financement du PAAEP afin d’étudier une éventuelle mobilisation de la rivière Saharenana, solution qui nécessiterait potentiellement un investissement deux fois supérieur.\n\nLe programme de branchement promotionnel, déjà initié dans le Grand Antananarivo, est également étendu à Antsiranana avec un objectif de plus de 2 000 nouveaux clients à l’horizon 2029.\n\nLe PAAEP appuie par ailleurs le MEAH et la JIRAMA dans le renforcement des capacités de la DREAH et de l’agence JIRAMA concernée, notamment par la dotation en véhicules et équipements divers (4x4, citerne, etc.).",
+    "description_status": "extracted_from_workbook_drawing_xml",
+    "photo_candidates": [
+      "media/ENS1_GRP1_Img02.jpeg",
+      "media/ENS1_GRP1_Img01.jpeg"
+    ],
+    "photo_association_status": "candidate_by_excel_group_and_shape_name_not_yet_visually_validated"
+  }
+]

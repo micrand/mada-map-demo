@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "created_at": "2026-12-29",
+  "source_workbook": "PAAEP_Carte dynamique des interventions (18 septembre 2026) Part.HARSON(2).xlsm",
+  "source_shapefile_archive": "Shapefiles 68 centres(2).zip",
+  "counts": {
+    "geographic_points": 68,
+    "city_sheets": 11,
+    "drawing_text_shapes": 31,
+    "picture_objects": 39,
+    "media_files_extracted": 39,
+    "shapefile_layers": {
+      "Villes_secondaires_PAAEP": 9,
+      "41_Autres_Centres_JIRAMA": 40,
+      "Centres_JIRAMA_Cote_Est": 19
+    }
+  },
+  "validation": {
+    "coordinates": "WGS84 longitude/latitude based on PRJ and point geometry",
+    "photo_city_links": "candidate only; visual validation required",
+    "vba_behavior": "not executed; event assignments not certified",
+    "city_to_68_point_mapping": "not assumed; requires explicit business validation"
+  }
+}
