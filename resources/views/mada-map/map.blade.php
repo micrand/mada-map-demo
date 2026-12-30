@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Mada Map Demo — carte interactive</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-    <link rel="stylesheet" href="{{ asset('paaep/css/map.css') }}">
+    <link rel="stylesheet" href="{{ asset('paaep/css/map.css') }}?v={{ filemtime(public_path('paaep/css/map.css')) }}">
 </head>
 <body>
 <div class="mada-map-app">
@@ -13,10 +13,9 @@
         <div class="brand"><img src="{{ asset('paaep/media/Logo_PAAEP.jpeg') }}" alt="Logo PAAEP"><div><strong>Programme d’Appui à l’Accès à l’Eau Potable</strong><span>Carte interactive des interventions</span></div></div>
         <div class="header-logos"><img src="{{ asset('paaep/media/Logo_MEAH.png') }}" alt="MEAH"><img src="{{ asset('paaep/media/Logo_RepMada.png') }}" alt="République de Madagascar"></div>
     </header>
-    <nav class="modebar" aria-label="Ensembles d'interventions">
-        <button class="mode-btn active" data-mode="ens1" type="button">ENS1 · Interventions par ville</button>
-        <button class="mode-btn" data-mode="ens2" type="button">ENS2 · Infrastructures résilientes</button>
-        <button class="mode-btn" data-mode="ens3" type="button">ENS3 · Financement additionnel</button>
+    <nav class="modebar" aria-label="Filtres des interventions">
+        <button class="mode-btn active" type="button" data-map-view="ens2" aria-pressed="true">11 localités · Infrastructures résilientes</button>
+        <button class="mode-btn" type="button" data-map-view="ens3" aria-pressed="false">Financement additionnel · 68 centres</button>
     </nav>
     <main class="workspace">
         <aside class="sidebar">
@@ -35,7 +34,7 @@
         </aside>
         <section class="map-column">
             <div id="mada-map" role="application" aria-label="Carte interactive des interventions à Madagascar"></div>
-            <div class="map-legend"><span><i class="dot city"></i> Ville secondaire PAAEP</span><span><i class="dot centre"></i> Autre centre JIRAMA</span><span class="legend-note">Carte fixe · sélection des marqueurs activée</span></div>
+            <div class="map-legend"><span><i class="dot city"></i> Ville secondaire PAAEP</span><span><i class="dot centre"></i> Autre centre JIRAMA</span><span class="legend-note">Zoomez pour séparer les marqueurs regroupés</span></div>
         </section>
         <aside class="detail-panel" id="detail-panel"><div class="empty-state"><div class="empty-icon">⌖</div><h2>Explorer les interventions</h2><p>Choisissez une ville, un groupe ENS1 ou un marqueur pour afficher les informations disponibles.</p></div></aside>
     </main>
@@ -50,6 +49,8 @@ window.MADA_MAP_CONFIG = {
   mediaUrl: @json(asset('paaep/media'))
 };
 </script>
-<script src="{{ asset('paaep/js/map.js') }}"></script>
+<script src="{{ asset('paaep/js/map.js') }}?v={{ filemtime(public_path('paaep/js/map.js')) }}"></script>
 </body>
 </html>
+
+

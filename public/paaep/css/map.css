@@ -10,3 +10,143 @@
 #mada-map.leaflet-container { width: 100%; height: 100%; min-height: 580px; overflow: hidden; }
 #mada-map .leaflet-tile { max-width: none !important; max-height: none !important; }
 #mada-map .leaflet-tile-container img { width: 256px; height: 256px; }
+
+/* Map clarity: category colors match the map and dense locations stay legible. */
+.dot.city { background: #e47727; }
+.dot.centre { background: #0789aa; }
+.marker-cluster-wrap { background: transparent; border: 0; }
+.marker-cluster {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 3px solid rgba(255,255,255,.96);
+  border-radius: 50%;
+  background: #075985;
+  box-shadow: 0 2px 8px rgba(18,45,60,.32);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+.marker-cluster:hover { background: #0b779b; transform: scale(1.08); }
+.workspace { align-items: stretch; }
+.map-column { min-width: 0; min-height: 0; }
+#mada-map.leaflet-container { flex: 1 1 auto; height: auto; min-height: 580px; }
+.leaflet-control-zoom a { color: #174a63 !important; }
+@media (max-width: 1100px) {
+  .map-column { min-height: 550px; }
+  #mada-map.leaflet-container { min-height: 500px; }
+}
+@media (max-width: 700px) {
+  .map-column { min-height: 480px; }
+  #mada-map.leaflet-container { min-height: 430px; }
+}
+.city-marker-label {
+  border: 1px solid #e7a36e;
+  border-radius: 5px;
+  background: rgba(255,255,255,.96);
+  box-shadow: 0 1px 5px rgba(23,43,58,.2);
+  color: #754012;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 6px;
+  white-space: nowrap;
+}
+.city-marker-label::before { border-right-color: #fff; }.selected-marker-label {
+  border: 1px solid #5b9db8;
+  border-radius: 5px;
+  background: rgba(255,255,255,.97);
+  box-shadow: 0 1px 5px rgba(23,43,58,.2);
+  color: #075985;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 6px;
+  white-space: nowrap;
+}
+.selected-marker-label::before { border-right-color: #fff; }
+/* Local Leaflet layout fallback: keeps map panes and controls visible if CDN CSS fails. */
+.leaflet-container { position: relative; overflow: hidden; outline: 0; background: #dcebf1; }
+.leaflet-pane,
+.leaflet-tile,
+.leaflet-marker-icon,
+.leaflet-marker-shadow,
+.leaflet-tile-container,
+.leaflet-pane > svg,
+.leaflet-pane > canvas,
+.leaflet-zoom-box,
+.leaflet-image-layer,
+.leaflet-layer { position: absolute; left: 0; top: 0; }
+.leaflet-map-pane { z-index: 400; }
+.leaflet-tile-pane { z-index: 200; }
+.leaflet-overlay-pane { z-index: 400; }
+.leaflet-shadow-pane { z-index: 500; }
+.leaflet-marker-pane { z-index: 600; }
+.leaflet-tooltip-pane { z-index: 650; }
+.leaflet-popup-pane { z-index: 700; }
+.leaflet-map-pane svg { z-index: 200; }
+.leaflet-tile { width: 256px; height: 256px; visibility: hidden; }
+.leaflet-tile-loaded { visibility: inherit; }
+.leaflet-container .leaflet-overlay-pane svg { max-width: none !important; max-height: none !important; }
+.leaflet-container img.leaflet-tile,
+.leaflet-container .leaflet-marker-pane img,
+.leaflet-container .leaflet-shadow-pane img,
+.leaflet-container img.leaflet-image-layer { max-width: none !important; max-height: none !important; padding: 0; }
+.leaflet-control-container { position: absolute; inset: 0; pointer-events: none; }
+.leaflet-control { position: relative; z-index: 800; pointer-events: auto; }
+.leaflet-top, .leaflet-bottom { position: absolute; z-index: 1000; pointer-events: none; }
+.leaflet-top { top: 0; }
+.leaflet-bottom { bottom: 0; }
+.leaflet-left { left: 0; }
+.leaflet-right { right: 0; }
+.leaflet-control { float: left; clear: both; margin: 10px; }
+.leaflet-right .leaflet-control { float: right; }
+.leaflet-control-zoom a { display: block; width: 30px; height: 30px; background: #fff; color: #174a63; text-align: center; text-decoration: none; font: bold 20px/30px Arial, sans-serif; }
+.leaflet-control-zoom-in { border-radius: 5px 5px 0 0; }
+.leaflet-control-zoom-out { border-top: 1px solid #dce4e9; border-radius: 0 0 5px 5px; }
+.leaflet-control-attribution { background: rgba(255,255,255,.85); padding: 0 5px; font-size: 10px; }
+.leaflet-marker-icon, .leaflet-marker-shadow { display: block; }
+.leaflet-tooltip { position: absolute; padding: 4px 7px; border: 1px solid #d5e0e5; border-radius: 4px; background: #fff; color: #172b3a; white-space: nowrap; pointer-events: none; }
+/* Full viewport layout: side panels scroll independently; map uses the remaining screen height. */
+html, body { height: 100%; }
+body { overflow: hidden; }
+.mada-map-app { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
+.mada-map-header { flex: 0 0 76px; }
+.workspace {
+  flex: 1 1 auto;
+  min-height: 0;
+  grid-template-columns: minmax(240px, 300px) minmax(0, 1fr) minmax(280px, 360px);
+  grid-template-rows: minmax(0, 1fr);
+}
+.sidebar, .detail-panel, .map-column { min-height: 0; max-height: 100%; }
+.sidebar { overflow-x: hidden; overflow-y: auto; }
+.city-list { flex: 0 0 auto; overflow: visible; }
+.detail-panel { overflow-x: hidden; overflow-y: auto; }
+.map-column { overflow: hidden; }
+#mada-map.leaflet-container { flex: 1 1 0; width: 100%; height: auto; min-height: 0; }
+.map-legend { flex: 0 0 auto; }
+.mada-map-app > footer { flex: 0 0 auto; }
+
+@media (max-width: 1100px) {
+  .workspace { grid-template-columns: minmax(220px, 260px) minmax(0, 1fr) minmax(240px, 300px); }
+  .detail-panel { grid-column: auto; min-height: 0; }
+  .map-column { min-height: 0; }
+  #mada-map.leaflet-container { min-height: 0; }
+}
+@media (max-width: 760px) {
+  body { overflow: auto; }
+  .mada-map-app { height: auto; min-height: 100vh; min-height: 100dvh; overflow: visible; }
+  .mada-map-header { flex-basis: auto; min-height: 76px; }
+  .workspace {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .sidebar { max-height: 42vh; }
+  .map-column { flex: 0 0 58vh; min-height: 420px; }
+  #mada-map.leaflet-container { min-height: 0; }
+  .detail-panel { flex: 0 0 auto; max-height: 42vh; min-height: 0; }
+}
+.detail-photo-grid.single { grid-template-columns: 1fr; }
+.detail-photo-grid.single img { height: auto; max-height: 260px; object-fit: contain; }
